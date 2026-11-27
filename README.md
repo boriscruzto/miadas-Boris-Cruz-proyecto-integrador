@@ -2,7 +2,7 @@
 Proyecto Integrador Módulo: Preparación, Recopilación y Análisis Exploratorio de Datos · MIADAS 2da versión
 # Proyecto Integrador: Análisis Exploratorio y Calidad de Datos de Tráfico de Red (UNSW-NB15)
 
-**Programa:** Maestría en Inteligencia Artificial y Ciencia de Datos (MIADAS - 2da versión) · UMSA  
+**Programa:** Maestría en Inteligencia Artificial y Ciencia de Datos MIADAS · UMSA  
 **Módulo:** Preparación, Recopilación y Análisis Exploratorio de Datos  
 **Docente:** M.Sc. Marcelo Pinto Macedo  
 **Autor:** Boris Iván Cruz Torrico  
@@ -20,8 +20,7 @@ Los Centros de Operaciones de Seguridad (SOC) enfrentan una alta fatiga de alert
 
 ## 3. Contenido del Repositorio
 * `Proyecto_Integrador_UNSW_NB15_Final.ipynb`: Notebook ejecutado en Google Colab con la recopilación, limpieza documentada, análisis exploratorio (EDA), evaluación bajo la norma ISO/IEC 25012 y conclusiones.
-* `Reporte_Calidad_ISO_25012.pdf`: Documento técnico con la evaluación de calidad de datos y registro de decisiones.
-* `Presentacion_Proyecto_UNSW_NB15.pdf`: Presentación ejecutiva (10 diapositivas) para la defensa en la Sesión 12.
+* `README.md`: Este archivo.
 
 ## 4. Principales Hallazgos
 * **Proporción de tráfico:** 95.16% Normal vs. 4.84% Ataques (99,643 eventos maliciosos).
