@@ -19,7 +19,7 @@ Los Centros de Operaciones de Seguridad (SOC) enfrentan una alta fatiga de alert
 > *¿Qué protocolos de red y servicios concentran la mayor proporción de ataques en el conjunto de datos UNSW-NB15, y cuáles son las categorías de intrusión más frecuentes para priorizar las reglas de detección y bloqueo en el firewall?*
 
 ## 3. Contenido del Repositorio
-* `Proyecto_Integrador_UNSW_NB15_Final.ipynb`: Notebook ejecutado en Google Colab con la recopilación, limpieza documentada, análisis exploratorio (EDA), evaluación bajo la norma ISO/IEC 25012 y conclusiones.
+* `miadas_Boris_Cruz_proyecto_integrador_final.ipynb`: Notebook ejecutado en Google Colab con la recopilación, limpieza documentada, análisis exploratorio (EDA), evaluación bajo la norma ISO/IEC 25012 y conclusiones.
 * `README.md`: Este archivo.
 
 ## 4. Principales Hallazgos
@@ -29,5 +29,6 @@ Los Centros de Operaciones de Seguridad (SOC) enfrentan una alta fatiga de alert
 * **Categorías críticas:** Exploits (27.7%), Generic (25.5%) y Fuzzers (21.9%).
 
 ## 5. Referencias (APA 7)
+* Google. (2026). Gemini Flash 3.5. https://gemini.google.com. 
 * International Organization for Standardization. (2008). *Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data quality model* (ISO/IEC Standard No. 25012). https://iso.org
 * Moustafa, N., & Slay, J. (2015). UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set). *2015 Military Communications and Information Systems Conference (MilCIS)*, 1–6. https://doi.org
