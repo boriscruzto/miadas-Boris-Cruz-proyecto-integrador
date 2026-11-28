@@ -10,6 +10,7 @@ Proyecto Integrador Módulo: Preparación, Recopilación y Análisis Exploratori
 ## 1. Conjunto de Datos
 * **Nombre:** UNSW-NB15 Network Intrusion Dataset
 * **Fuente:** Australian Centre for Cyber Security (ACCS) - UNSW Canberra (obtenido vía Kaggle API: `mrwellsdavid/unsw-nb15`).
+* **Dirección:** https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15
 * **Volumen:** 2,540,047 registros crudos (49 variables) integrados desde 4 archivos CSV (~559 MB). Tras la limpieza y eliminación de 480,632 duplicados exactos (18.92%), el dataset consolidado cuenta con **2,059,415 registros únicos**.
 * *Nota:* Debido al tamaño de los archivos fuente (>500 MB), el notebook descarga los datos automáticamente mediante `kagglehub` para garantizar reproducibilidad sin alojar archivos pesados en GitHub.
 
